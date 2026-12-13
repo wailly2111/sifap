@@ -1,0 +1,11 @@
+{
+  "name": "sifap",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "jszip": "3.10.1"
+  },
+  "scripts": {
+    "build": "cp node_modules/jszip/dist/jszip.min.js public/jszip.min.js && node --check public/app.js"
+  }
+}
